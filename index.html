@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .hdg1{
+            background-color: rgb(165, 196, 241);
+        }
+
+        .hdg2{
+            background-color: rgb(14, 170, 243);
+        }
+
+
+        .bgc1{
+            background-color: pink;
+        }
+
+        .bgc2{
+            background-color: rgb(204, 116, 131);
+        }
+
+
+
+    </style>
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <h2 class="hdg1">Mehar</h2>
+    <h2 class="hdg2">Sharmeen</h2>
+
+    <button class="btn1">Add bg-color to M</button>
+    <button class="btn2">Add bg-color to S</button>
+    <button class="btn3">Remove</button>
+
+
+
+
+    <script>
+$(document).ready(function(){
+$('.btn1').click(function(){
+
+    $('.hdg1').addClass('bgc1')
+})
+
+$('.btn2').click(function(){
+
+    $('.hdg2').addClass('bgc2')
+})
+
+$('.btn3').click(function(){
+
+    $('.hdg2').removeClass('bgc2')
+})
+
+});
+
+
+    </script>
+</body>
+
+</html>
